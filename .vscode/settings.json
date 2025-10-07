@@ -1,0 +1,16 @@
+{
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.debug.settings.hotCodeReplace": "auto",
+    "java.debug.settings.enableRunDebugCodeLens": true,
+    "java.compile.nullAnalysis.mode": "disabled",
+    "azureFunctions.javaBuildTool": "maven",
+    "azureFunctions.deploySubpath": "target/azure-functions/azure-function-java-1759371080998",
+    "azureFunctions.projectLanguage": "Java",
+    "azureFunctions.projectRuntime": "~4",
+    "azureFunctions.preDeployTask": "Build Functions",
+    "debug.internalConsoleOptions": "neverOpen",
+    "files.exclude": {
+        "**/target": false,
+        "**/.vscode": false
+    }
+}
